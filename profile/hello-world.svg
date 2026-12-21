@@ -1,0 +1,89 @@
+<!-- https://github.com/DenverCoder1/readme-typing-svg/ -->
+<svg xmlns='http://www.w3.org/2000/svg'
+    xmlns:xlink='http://www.w3.org/1999/xlink'
+    viewBox='0 0 1000 200'
+    style='background-color: #00000000;'
+    width='1000px' height='200px'>
+
+    <defs>
+        <!-- Rounded card clip -->
+        <clipPath id='cardClip'>
+            <rect x='0' y='0' width='1000' height='200' rx='32'/>
+        </clipPath>
+
+        <!-- 双拼底色：左黑 / 右白，各自带渐变 -->
+        <linearGradient id='bgBlack' gradientUnits='userSpaceOnUse' x1='0' y1='0' x2='0' y2='200'>
+            <stop offset='0' stop-color='#161616'/>
+            <stop offset='0.55' stop-color='#050505'/>
+            <stop offset='1' stop-color='#000000'/>
+        </linearGradient>
+        <linearGradient id='bgWhite' gradientUnits='userSpaceOnUse' x1='0' y1='0' x2='0' y2='200'>
+            <stop offset='0' stop-color='#FFFFFF'/>
+            <stop offset='0.45' stop-color='#F7F7F7'/>
+            <stop offset='1' stop-color='#DFDFDF'/>
+        </linearGradient>
+
+        <!-- 文字渐变：Hello 为白到银灰，World! 为黑到炭灰，在正中换色 -->
+        <linearGradient id='heroInk' gradientUnits='userSpaceOnUse' x1='240.8' y1='0' x2='759.2' y2='0'>
+            <stop offset='0' stop-color='#FFFFFF'/>
+            <stop offset='0.417' stop-color='#B8B8B8'/>
+            <stop offset='0.4999' stop-color='#B8B8B8'/>
+            <stop offset='0.5' stop-color='#000000'/>
+            <stop offset='0.875' stop-color='#6A6A6A'/>
+            <stop offset='1' stop-color='#6A6A6A'/>
+        </linearGradient>
+
+        <!-- 细描边让白色那半在浅色页面上也有轮廓 -->
+        <linearGradient id='edge' gradientUnits='userSpaceOnUse' x1='0' y1='0' x2='1000' y2='0'>
+            <stop offset='0' stop-color='#4A4A4A'/>
+            <stop offset='0.4999' stop-color='#2E2E2E'/>
+            <stop offset='0.5' stop-color='#C9C9C9'/>
+            <stop offset='1' stop-color='#C9C9C9'/>
+        </linearGradient>
+    </defs>
+
+    <g clip-path='url(#cardClip)'>
+        <rect x='0' y='0' width='500' height='200' fill='url(#bgBlack)'/>
+        <rect x='500' y='0' width='500' height='200' fill='url(#bgWhite)'/>
+    </g>
+    <rect x='1.25' y='1.25' width='997.5' height='197.5' rx='30.75' fill='none' stroke='url(#edge)' stroke-width='2.5'/>
+
+    <style>
+@font-face {
+  font-family: 'Fira Code';
+  font-style: normal;
+  font-weight: 700;
+  font-display: fallback;
+  src: url(data:font/truetype;base64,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) format('truetype');
+}
+</style>
+
+                                <path id='path0'>
+                            <!-- Single line -->
+                                <animate id='d0' attributeName='d' begin='0s;d1.end'
+                    dur='6000ms' fill='remove'
+                    values='m0,100 h0 ; m0,100 h1000 ; m0,100 h1000 ; m0,100 h0' keyTimes='0;0.66666666666667;0.83333333333333;1' />
+                    </path>
+    <text font-family='"Fira Code", monospace' fill='url(#heroInk)' font-size='72'
+        dominant-baseline='middle'
+        x='50%' text-anchor='middle'
+        letter-spacing='normal'>
+        <textPath xlink:href='#path0'>
+            Hello World!
+        </textPath>
+    </text>
+                <path id='path1'>
+                            <!-- Single line -->
+                                <animate id='d1' attributeName='d' begin='d0.end'
+                    dur='6000ms' fill='remove'
+                    values='m0,100 h0 ; m0,100 h1000 ; m0,100 h1000 ; m0,100 h0' keyTimes='0;0.66666666666667;0.83333333333333;1' />
+                    </path>
+    <text font-family='"Fira Code", monospace' fill='url(#heroInk)' font-size='72'
+        dominant-baseline='middle'
+        x='50%' text-anchor='middle'
+        letter-spacing='normal'>
+        <textPath xlink:href='#path1'>
+            Hello World!
+        </textPath>
+    </text>
+</svg>
